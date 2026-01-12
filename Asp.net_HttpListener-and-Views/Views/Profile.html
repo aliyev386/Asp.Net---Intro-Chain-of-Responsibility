@@ -1,0 +1,243 @@
+﻿<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instagram | Profil</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #fafafa;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        /* Profil Üst Hissə */
+        .profile-container {
+            max-width: 935px;
+            width: 100%;
+            padding: 30px 20px;
+        }
+
+        header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 44px;
+        }
+
+        .profile-image-container {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+        }
+
+        .profile-image {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 1px solid #dbdbdb;
+            padding: 5px;
+        }
+
+        .profile-info {
+            flex: 2;
+        }
+
+        .username-row {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            margin-bottom: 20px;
+        }
+
+        .username {
+            font-size: 28px;
+            font-weight: 300;
+        }
+
+        .edit-profile-btn {
+            background-color: #efefef;
+            border: none;
+            padding: 5px 15px;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 14px;
+            cursor: pointer;
+        }
+
+        .stats-row {
+            display: flex;
+            gap: 40px;
+            margin-bottom: 20px;
+            list-style: none;
+            padding: 0;
+        }
+
+            .stats-row li b {
+                font-weight: 600;
+            }
+
+        .bio {
+            font-size: 16px;
+            line-height: 24px;
+        }
+
+            .bio b {
+                display: block;
+            }
+
+        /* Postlar Bölməsi (Tablar) */
+        .profile-tabs {
+            border-top: 1px solid #dbdbdb;
+            display: flex;
+            justify-content: center;
+            gap: 60px;
+        }
+
+        .tab-item {
+            padding: 15px 0;
+            font-size: 12px;
+            font-weight: 600;
+            color: #8e8e8e;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            cursor: pointer;
+            border-top: 1px solid transparent;
+            margin-top: -1px;
+        }
+
+            .tab-item.active {
+                color: #262626;
+                border-top: 1px solid #262626;
+            }
+
+        /* Post Grid */
+        .posts-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 28px;
+            margin-top: 5px;
+        }
+
+        .post-item {
+            aspect-ratio: 1/1;
+            position: relative;
+            cursor: pointer;
+        }
+
+            .post-item img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+            }
+
+        .post-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.3);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            font-weight: bold;
+            opacity: 0;
+            transition: 0.3s;
+        }
+
+        .post-item:hover .post-overlay {
+            opacity: 1;
+        }
+
+        /* Mobil Versiya */
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .profile-image {
+                width: 80px;
+                height: 80px;
+                margin-bottom: 20px;
+            }
+
+            .stats-row {
+                gap: 20px;
+            }
+
+            .posts-grid {
+                gap: 3px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="profile-container">
+        <header>
+            <div class="profile-image-container">
+                <img src="https://picsum.photos/200/200?random=100" class="profile-image" alt="Profile">
+            </div>
+            <div class="profile-info">
+                <div class="username-row">
+                    <span class="username">sənin_istifadəçi_adın</span>
+                    <button class="edit-profile-btn">Profili düzəlt</button>
+                    <span>⚙️</span>
+                </div>
+                <ul class="stats-row">
+                    <li><b>54</b> post</li>
+                    <li><b>1,250</b> izləyici</li>
+                    <li><b>480</b> izlənilən</li>
+                </ul>
+                <div class="bio">
+                    <b>İstifadəçi Adı</b>
+                    Web Developer | UI/UX Designer <br>
+                    📍 Baku, Azerbaijan <br>
+                    <a href="#" style="color: #00376b; text-decoration: none; font-weight: 600;">github.com/profile</a>
+                </div>
+            </div>
+        </header>
+
+        <div class="profile-tabs">
+            <div class="tab-item active">POSTLAR</div>
+            <div class="tab-item">REELS</div>
+            <div class="tab-item">QEYD OLUNANLAR</div>
+            <div class="tab-item">ETİKETLƏNƏNLƏR</div>
+        </div>
+
+        <div class="posts-grid">
+            <div class="post-item">
+                <img src="https://picsum.photos/400/400?random=1" alt="Post">
+                <div class="post-overlay">❤️ 120 💬 15</div>
+            </div>
+            <div class="post-item">
+                <img src="https://picsum.photos/400/400?random=2" alt="Post">
+                <div class="post-overlay">❤️ 85 💬 4</div>
+            </div>
+            <div class="post-item">
+                <img src="https://picsum.photos/400/400?random=3" alt="Post">
+                <div class="post-overlay">❤️ 210 💬 30</div>
+            </div>
+            <div class="post-item">
+                <img src="https://picsum.photos/400/400?random=4" alt="Post">
+                <div class="post-overlay">❤️ 54 💬 2</div>
+            </div>
+            <div class="post-item">
+                <img src="https://picsum.photos/400/400?random=5" alt="Post">
+                <div class="post-overlay">❤️ 300 💬 45</div>
+            </div>
+            <div class="post-item">
+                <img src="https://picsum.photos/400/400?random=6" alt="Post">
+                <div class="post-overlay">❤️ 150 💬 10</div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

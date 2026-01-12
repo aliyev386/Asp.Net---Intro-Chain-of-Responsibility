@@ -1,0 +1,215 @@
+﻿<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instagram | Mesajlar</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #fff;
+            margin: 0;
+            display: flex;
+            height: 100vh;
+        }
+
+        /* Sol tərəf: Mesaj Siyahısı */
+        .sidebar {
+            width: 350px;
+            border-right: 1px solid #dbdbdb;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .sidebar-header {
+            padding: 20px;
+            font-weight: bold;
+            font-size: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .chat-list {
+            overflow-y: auto;
+            flex-grow: 1;
+        }
+
+        .chat-item {
+            display: flex;
+            align-items: center;
+            padding: 12px 20px;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+
+            .chat-item:hover {
+                background-color: #fafafa;
+            }
+
+            .chat-item img {
+                width: 56px;
+                height: 56px;
+                border-radius: 50%;
+                margin-right: 12px;
+            }
+
+        .chat-info .name {
+            font-weight: 500;
+            font-size: 14px;
+        }
+
+        .chat-info .last-msg {
+            font-size: 13px;
+            color: #8e8e8e;
+            margin-top: 3px;
+        }
+
+        /* Sağ tərəf: Söhbət Pəncərəsi */
+        .chat-window {
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+            background-color: #fff;
+        }
+
+        .chat-header {
+            padding: 15px 20px;
+            border-bottom: 1px solid #dbdbdb;
+            display: flex;
+            align-items: center;
+            font-weight: 600;
+        }
+
+            .chat-header img {
+                width: 24px;
+                height: 24px;
+                border-radius: 50%;
+                margin-right: 10px;
+            }
+
+        .messages-area {
+            flex-grow: 1;
+            padding: 20px;
+            overflow-y: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        /* Mesaj Balonları */
+        .msg {
+            max-width: 60%;
+            padding: 10px 15px;
+            border-radius: 20px;
+            font-size: 14px;
+            line-height: 1.4;
+        }
+
+            .msg.received {
+                background-color: #efefef;
+                align-self: flex-start;
+            }
+
+            .msg.sent {
+                background-color: #3797f0;
+                color: white;
+                align-self: flex-end;
+            }
+
+        /* Mesaj Giriş Hissəsi */
+        .input-area {
+            padding: 20px;
+        }
+
+        .input-box {
+            border: 1px solid #dbdbdb;
+            border-radius: 30px;
+            padding: 10px 20px;
+            display: flex;
+            align-items: center;
+        }
+
+            .input-box input {
+                flex-grow: 1;
+                border: none;
+                outline: none;
+                font-size: 14px;
+            }
+
+        .send-btn {
+            color: #0095f6;
+            font-weight: 600;
+            cursor: pointer;
+            margin-left: 10px;
+        }
+
+        /* Mobil üçün sadələşdirmə */
+        @media (max-width: 768px) {
+            .sidebar {
+                width: 80px;
+            }
+
+            .chat-info, .sidebar-header span {
+                display: none;
+            }
+
+            .chat-item {
+                justify-content: center;
+                padding: 10px;
+            }
+
+                .chat-item img {
+                    margin: 0;
+                }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="sidebar">
+        <div class="sidebar-header">
+            <span>istifadeci_adi</span>
+            <div style="cursor:pointer">📝</div>
+        </div>
+        <div class="chat-list">
+            <div class="chat-item">
+                <img src="https://picsum.photos/100/100?random=10" alt="user">
+                <div class="chat-info">
+                    <div class="name">ali_dev</div>
+                    <div class="last-msg">Salam, kodlar hazırdır? · 1s</div>
+                </div>
+            </div>
+            <div class="chat-item" style="background-color: #efefef;">
+                <img src="https://picsum.photos/100/100?random=11" alt="user">
+                <div class="chat-info">
+                    <div class="name">designer_gunay</div>
+                    <div class="last-msg">Yeni dizaynı göndərdim. · 2s</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="chat-window">
+        <div class="chat-header">
+            <img src="https://picsum.photos/100/100?random=11" alt="user">
+            <span>designer_gunay</span>
+        </div>
+
+        <div class="messages-area">
+            <div class="msg received">Salam! Yeni layout-u bitirmisən?</div>
+            <div class="msg sent">Hə, CSS hissəsini indicə tamamladım.</div>
+            <div class="msg received">Əla! Kodları mənə göndərə bilərsən?</div>
+            <div class="msg sent">Əlbəttə, buyur bax.</div>
+        </div>
+
+        <div class="input-area">
+            <div class="input-box">
+                <input type="text" placeholder="Mesaj yazın...">
+                <div class="send-btn">Göndər</div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

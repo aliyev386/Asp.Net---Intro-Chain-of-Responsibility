@@ -1,0 +1,174 @@
+﻿<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instagram | Axtarış</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #fff;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+        }
+
+        .search-container {
+            width: 100%;
+            max-width: 600px;
+            padding-top: 20px;
+        }
+
+        /* Axtarış qutusu */
+        .search-header {
+            padding: 0 16px 15px 16px;
+            border-bottom: 1px solid #efefef;
+        }
+
+        .search-input-wrapper {
+            position: relative;
+            background-color: #efefef;
+            border-radius: 8px;
+            padding: 8px 12px;
+            display: flex;
+            align-items: center;
+        }
+
+            .search-input-wrapper input {
+                background: transparent;
+                border: none;
+                outline: none;
+                width: 100%;
+                font-size: 16px;
+                padding-left: 10px;
+            }
+
+        /* Son axtarışlar hissəsi */
+        .recent-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 16px;
+        }
+
+            .recent-header h3 {
+                font-size: 16px;
+                margin: 0;
+            }
+
+        .clear-all {
+            color: #0095f6;
+            font-weight: 600;
+            font-size: 14px;
+            cursor: pointer;
+        }
+
+        /* İstifadəçi siyahısı */
+        .search-results {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .search-item {
+            display: flex;
+            align-items: center;
+            padding: 8px 16px;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+
+            .search-item:hover {
+                background-color: #fafafa;
+            }
+
+        .user-avatar {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            margin-right: 12px;
+            object-fit: cover;
+        }
+
+        .user-details {
+            flex-grow: 1;
+        }
+
+        .user-name {
+            font-weight: 600;
+            font-size: 14px;
+            display: block;
+        }
+
+        .full-name {
+            color: #8e8e8e;
+            font-size: 14px;
+        }
+
+        .remove-btn {
+            color: #8e8e8e;
+            font-size: 18px;
+            cursor: pointer;
+            padding: 5px;
+        }
+
+        /* Boş vəziyyət üçün yazı */
+        .no-recent {
+            text-align: center;
+            color: #8e8e8e;
+            margin-top: 50px;
+            display: none; /* Lazım olanda açmaq olar */
+        }
+    </style>
+</head>
+<body>
+
+    <div class="search-container">
+        <div class="search-header">
+            <div class="search-input-wrapper">
+                <span>🔍</span>
+                <input type="text" placeholder="Axtar">
+            </div>
+        </div>
+
+        <div class="recent-header">
+            <h3>Sonuncular</h3>
+            <span class="clear-all">Hamısını təmizlə</span>
+        </div>
+
+        <div class="search-results">
+
+            <div class="search-item">
+                <img src="https://picsum.photos/100/100?random=30" class="user-avatar" alt="user">
+                <div class="user-details">
+                    <span class="user-name">backend_master</span>
+                    <span class="full-name">Tural Həsənov</span>
+                </div>
+                <span class="remove-btn">×</span>
+            </div>
+
+            <div class="search-item">
+                <img src="https://picsum.photos/100/100?random=31" class="user-avatar" alt="user">
+                <div class="user-details">
+                    <span class="user-name">nature_lover</span>
+                    <span class="full-name">Aysel Məmmədova</span>
+                </div>
+                <span class="remove-btn">×</span>
+            </div>
+
+            <div class="search-item">
+                <img src="https://picsum.photos/100/100?random=32" class="user-avatar" alt="user">
+                <div class="user-details">
+                    <span class="user-name">photography_baku</span>
+                    <span class="full-name">Rauf Əliyev</span>
+                </div>
+                <span class="remove-btn">×</span>
+            </div>
+
+        </div>
+
+        <div class="no-recent">Son axtarış yoxdur.</div>
+    </div>
+
+</body>
+</html>

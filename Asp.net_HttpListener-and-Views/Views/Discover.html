@@ -1,0 +1,148 @@
+﻿<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instagram | Kəşf Et</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+            background-color: #fafafa;
+            margin: 0;
+            padding-top: 60px; /* Naviqasiya üçün boşluq */
+        }
+
+        /* Naviqasiya Paneli */
+        nav {
+            background-color: white;
+            border-bottom: 1px solid #dbdbdb;
+            width: 100%;
+            padding: 10px 0;
+            position: fixed;
+            top: 0;
+            display: flex;
+            justify-content: center;
+            z-index: 1000;
+        }
+
+        .nav-container {
+            width: 95%;
+            max-width: 935px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        /* Kəşf et Grid Sistemi */
+        .explore-container {
+            max-width: 935px;
+            margin: 20px auto;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr); /* 3 bərabər sütun */
+            gap: 4px; /* Şəkillər arasındakı məsafə */
+            padding: 0 4px;
+        }
+
+        /* Hər bir kvadrat post */
+        .explore-item {
+            position: relative;
+            aspect-ratio: 1 / 1; /* Kvadrat forma */
+            background-color: #efefef;
+            overflow: hidden;
+            cursor: pointer;
+        }
+
+            .explore-item img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                transition: filter 0.3s ease;
+            }
+
+        /* Üzərinə gələndə (Hover) effektləri */
+        .explore-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.3);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            font-weight: bold;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .explore-item:hover .explore-overlay {
+            opacity: 1;
+        }
+
+        /* Böyük post (Bəzən kəşf et bölməsində bir şəkil 2 qat böyük olur) */
+        .large {
+            grid-column: span 1;
+            grid-row: span 2;
+            height: auto;
+        }
+
+        /* Mobil cihazlar üçün tənzimləmə */
+        @media (max-width: 768px) {
+            .explore-container {
+                gap: 2px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="nav-container">
+            <div style="font-weight: bold; font-size: 20px;">Instagram</div>
+            <input type="text" placeholder="Axtar" style="padding: 5px; border: 1px solid #dbdbdb; border-radius: 5px; background: #efefef;">
+            <div>🔍</div>
+        </div>
+    </nav>
+
+    <div class="explore-container">
+        <div class="explore-item">
+            <div class="explore-overlay">❤️ 1.2k 💬 45</div>
+            <img src="https://picsum.photos/400/400?random=1" alt="Post">
+        </div>
+        <div class="explore-item">
+            <div class="explore-overlay">❤️ 850 💬 12</div>
+            <img src="https://picsum.photos/400/400?random=2" alt="Post">
+        </div>
+        <div class="explore-item">
+            <div class="explore-overlay">❤️ 2.4k 💬 130</div>
+            <img src="https://picsum.photos/400/400?random=3" alt="Post">
+        </div>
+        <div class="explore-item">
+            <div class="explore-overlay">❤️ 500 💬 8</div>
+            <img src="https://picsum.photos/400/400?random=4" alt="Post">
+        </div>
+        <div class="explore-item">
+            <div class="explore-overlay">❤️ 3.1k 💬 90</div>
+            <img src="https://picsum.photos/400/400?random=5" alt="Post">
+        </div>
+        <div class="explore-item">
+            <div class="explore-overlay">❤️ 15k 💬 400</div>
+            <img src="https://picsum.photos/400/400?random=6" alt="Post">
+        </div>
+        <div class="explore-item">
+            <div class="explore-overlay">❤️ 720 💬 20</div>
+            <img src="https://picsum.photos/400/400?random=7" alt="Post">
+        </div>
+        <div class="explore-item">
+            <div class="explore-overlay">❤️ 980 💬 33</div>
+            <img src="https://picsum.photos/400/400?random=8" alt="Post">
+        </div>
+        <div class="explore-item">
+            <div class="explore-overlay">❤️ 1.1k 💬 15</div>
+            <img src="https://picsum.photos/400/400?random=9" alt="Post">
+        </div>
+    </div>
+
+</body>
+</html>

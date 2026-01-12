@@ -1,0 +1,147 @@
+﻿<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instagram | Bildirişlər</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #fff;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+        }
+
+        .notifications-container {
+            width: 100%;
+            max-width: 600px;
+            padding: 20px 0;
+        }
+
+        .header {
+            padding: 0 20px 20px 20px;
+            font-size: 24px;
+            font-weight: bold;
+            border-bottom: 1px solid #efefef;
+        }
+
+        .section-title {
+            padding: 15px 20px;
+            font-weight: 600;
+            font-size: 16px;
+        }
+
+        .notification-item {
+            display: flex;
+            align-items: center;
+            padding: 12px 20px;
+            transition: background 0.2s;
+            cursor: pointer;
+        }
+
+            .notification-item:hover {
+                background-color: #fafafa;
+            }
+
+        .user-pic {
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            margin-right: 12px;
+            object-fit: cover;
+        }
+
+        .notif-text {
+            flex-grow: 1;
+            font-size: 14px;
+            line-height: 1.4;
+        }
+
+            .notif-text b {
+                font-weight: 600;
+            }
+
+            .notif-text span {
+                color: #8e8e8e;
+                margin-left: 5px;
+            }
+
+        /* Sağ tərəfdəki hərəkət düymələri və ya şəkillər */
+        .notif-action-img {
+            width: 40px;
+            height: 40px;
+            object-fit: cover;
+            border-radius: 4px;
+            margin-left: 10px;
+        }
+
+        .follow-btn {
+            background-color: #0095f6;
+            color: white;
+            border: none;
+            padding: 6px 16px;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 14px;
+            cursor: pointer;
+        }
+
+            .follow-btn.following {
+                background-color: #efefef;
+                color: black;
+            }
+    </style>
+</head>
+<body>
+
+    <div class="notifications-container">
+        <div class="header">Bildirişlər</div>
+
+        <div class="section-title">Bu gün</div>
+
+        <div class="notification-item">
+            <img src="https://picsum.photos/100/100?random=20" class="user-pic" alt="user">
+            <div class="notif-text">
+                <b>elvin_gadim</b> sənin şəkilli bəyəndi. <span>2s</span>
+            </div>
+            <img src="https://picsum.photos/100/100?random=1" class="notif-action-img" alt="post">
+        </div>
+
+        <div class="notification-item">
+            <img src="https://picsum.photos/100/100?random=21" class="user-pic" alt="user">
+            <div class="notif-text">
+                <b>murad_01</b> səni izləməyə başladı. <span>5s</span>
+            </div>
+            <button class="follow-btn">İzlə</button>
+        </div>
+
+        <div class="section-title">Bu həftə</div>
+
+        <div class="notification-item">
+            <img src="https://picsum.photos/100/100?random=22" class="user-pic" alt="user">
+            <div class="notif-text">
+                <b>ayten_design</b> və <b>digər 15 nəfər</b> sənin videonu bəyəndi. <span>2g</span>
+            </div>
+            <img src="https://picsum.photos/100/100?random=2" class="notif-action-img" alt="post">
+        </div>
+
+        <div class="notification-item">
+            <img src="https://picsum.photos/100/100?random=23" class="user-pic" alt="user">
+            <div class="notif-text">
+                <b>code_academy</b> sənin şərhinə rəy yazdı: "Super işdir!" <span>3g</span>
+            </div>
+            <img src="https://picsum.photos/100/100?random=3" class="notif-action-img" alt="post">
+        </div>
+
+        <div class="notification-item">
+            <img src="https://picsum.photos/100/100?random=24" class="user-pic" alt="user">
+            <div class="notif-text">
+                <b>leman_art</b> səni izləməyə başladı. <span>4g</span>
+            </div>
+            <button class="follow-btn following">İzləyirsən</button>
+        </div>
+    </div>
+
+</body>
+</html>

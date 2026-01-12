@@ -1,0 +1,14 @@
+C:\Users\Omer\Desktop\Asp.net_HttpListener-and-Views\Asp.net_HttpListener-and-Views\obj\Debug\net8.0\Asp.net_HttpListener-and-Views.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Omer\Desktop\Asp.net_HttpListener-and-Views\Asp.net_HttpListener-and-Views\obj\Debug\net8.0\Asp.net_HttpListener-and-Views.AssemblyInfoInputs.cache
+C:\Users\Omer\Desktop\Asp.net_HttpListener-and-Views\Asp.net_HttpListener-and-Views\obj\Debug\net8.0\Asp.net_HttpListener-and-Views.AssemblyInfo.cs
+C:\Users\Omer\Desktop\Asp.net_HttpListener-and-Views\Asp.net_HttpListener-and-Views\obj\Debug\net8.0\Asp.net_HttpListener-and-Views.csproj.CoreCompileInputs.cache
+C:\Users\Omer\Desktop\Asp.net_HttpListener-and-Views\Asp.net_HttpListener-and-Views\bin\Debug\net8.0\Asp.net_HttpListener-and-Views.exe
+C:\Users\Omer\Desktop\Asp.net_HttpListener-and-Views\Asp.net_HttpListener-and-Views\bin\Debug\net8.0\Asp.net_HttpListener-and-Views.deps.json
+C:\Users\Omer\Desktop\Asp.net_HttpListener-and-Views\Asp.net_HttpListener-and-Views\bin\Debug\net8.0\Asp.net_HttpListener-and-Views.runtimeconfig.json
+C:\Users\Omer\Desktop\Asp.net_HttpListener-and-Views\Asp.net_HttpListener-and-Views\bin\Debug\net8.0\Asp.net_HttpListener-and-Views.dll
+C:\Users\Omer\Desktop\Asp.net_HttpListener-and-Views\Asp.net_HttpListener-and-Views\bin\Debug\net8.0\Asp.net_HttpListener-and-Views.pdb
+C:\Users\Omer\Desktop\Asp.net_HttpListener-and-Views\Asp.net_HttpListener-and-Views\obj\Debug\net8.0\Asp.net_HttpListener-and-Views.dll
+C:\Users\Omer\Desktop\Asp.net_HttpListener-and-Views\Asp.net_HttpListener-and-Views\obj\Debug\net8.0\refint\Asp.net_HttpListener-and-Views.dll
+C:\Users\Omer\Desktop\Asp.net_HttpListener-and-Views\Asp.net_HttpListener-and-Views\obj\Debug\net8.0\Asp.net_HttpListener-and-Views.pdb
+C:\Users\Omer\Desktop\Asp.net_HttpListener-and-Views\Asp.net_HttpListener-and-Views\obj\Debug\net8.0\Asp.net_HttpListener-and-Views.genruntimeconfig.cache
+C:\Users\Omer\Desktop\Asp.net_HttpListener-and-Views\Asp.net_HttpListener-and-Views\obj\Debug\net8.0\ref\Asp.net_HttpListener-and-Views.dll

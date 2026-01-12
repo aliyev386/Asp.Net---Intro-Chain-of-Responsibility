@@ -1,0 +1,154 @@
+﻿<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instagram Clone</title>
+    <style>
+        /* CSS kodları burada başlayır */
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #fafafa;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        /* Naviqasiya Paneli */
+        nav {
+            background-color: white;
+            border-bottom: 1px solid #dbdbdb;
+            width: 100%;
+            padding: 10px 0;
+            position: fixed;
+            top: 0;
+            z-index: 100;
+            display: flex;
+            justify-content: center;
+        }
+
+        .nav-container {
+            width: 90%;
+            max-width: 935px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            font-style: italic;
+        }
+
+        /* Ana Məzmun Sahəsi */
+        main {
+            margin-top: 80px;
+            width: 90%;
+            max-width: 600px;
+        }
+
+        /* Post Dizaynı */
+        .post {
+            background-color: white;
+            border: 1px solid #dbdbdb;
+            border-radius: 3px;
+            margin-bottom: 20px;
+        }
+
+        .post-header {
+            padding: 14px;
+            display: flex;
+            align-items: center;
+        }
+
+        .profile-pic {
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            background-color: #bbb;
+            margin-right: 10px;
+        }
+
+        .username {
+            font-weight: 600;
+            font-size: 14px;
+        }
+
+        .post-image {
+            width: 100%;
+            aspect-ratio: 1 / 1;
+            background-color: #efefef;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #8e8e8e;
+        }
+
+        .post-footer {
+            padding: 12px;
+        }
+
+        .actions {
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+
+        .caption {
+            font-size: 14px;
+            line-height: 18px;
+        }
+
+            .caption span {
+                font-weight: 600;
+                margin-right: 5px;
+            }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="nav-container">
+            <div class="logo">Instagram</div>
+            <input type="text" placeholder="Axtarış">
+            <div>Ev</div>
+        </div>
+    </nav>
+
+    <main>
+        <article class="post">
+            <div class="post-header">
+                <div class="profile-pic"></div>
+                <div class="username">istifadeci_adi_1</div>
+            </div>
+            <div class="post-image">
+                [Bura şəkil gələcək]
+            </div>
+            <div class="post-footer">
+                <div class="actions">❤️ 💬 🚀</div>
+                <div class="caption">
+                    <span>istifadeci_adi_1</span> Bu gün çox gözəl bir gündür! #kodlama #html
+                </div>
+            </div>
+        </article>
+
+        <article class="post">
+            <div class="post-header">
+                <div class="profile-pic"></div>
+                <div class="username">developer_baku</div>
+            </div>
+            <div class="post-image">
+                [Bura şəkil gələcək]
+            </div>
+            <div class="post-footer">
+                <div class="actions">❤️ 💬 🚀</div>
+                <div class="caption">
+                    <span>developer_baku</span> CSS ilə dizayn hazırlamaq maraqlıdır.
+                </div>
+            </div>
+        </article>
+    </main>
+
+</body>
+</html>

@@ -1,0 +1,177 @@
+﻿<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instagram | Giriş</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #fafafa;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+        }
+
+        /* Ana Giriş Qutusu */
+        .login-container {
+            width: 100%;
+            max-width: 350px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .box {
+            background-color: white;
+            border: 1px solid #dbdbdb;
+            padding: 40px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+
+        .logo {
+            font-size: 35px;
+            font-weight: bold;
+            font-style: italic;
+            margin-bottom: 30px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        /* İnputlar */
+        form {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #dbdbdb;
+            border-radius: 3px;
+            background-color: #fafafa;
+            font-size: 12px;
+            box-sizing: border-box;
+        }
+
+            input:focus {
+                border-color: #a8a8a8;
+                outline: none;
+            }
+
+        .login-btn {
+            background-color: #0095f6;
+            color: white;
+            border: none;
+            padding: 7px;
+            border-radius: 8px;
+            font-weight: 600;
+            margin-top: 8px;
+            cursor: pointer;
+        }
+
+            .login-btn:disabled {
+                background-color: #b2dffc;
+                cursor: default;
+            }
+
+        /* Və ya xətti */
+        .separator {
+            display: flex;
+            align-items: center;
+            width: 100%;
+            margin: 20px 0;
+        }
+
+        .line {
+            height: 1px;
+            background-color: #dbdbdb;
+            flex-grow: 1;
+        }
+
+        .or-text {
+            margin: 0 18px;
+            color: #8e8e8e;
+            font-size: 13px;
+            font-weight: 600;
+        }
+
+        /* Facebook və Şifrəni unutdum */
+        .fb-login {
+            color: #385185;
+            font-weight: 600;
+            font-size: 14px;
+            cursor: pointer;
+            text-decoration: none;
+            margin-bottom: 20px;
+        }
+
+        .forgot-password {
+            color: #00376b;
+            font-size: 12px;
+            text-decoration: none;
+        }
+
+        /* Qeydiyyat qutusu */
+        .signup-box {
+            padding: 20px;
+            font-size: 14px;
+        }
+
+            .signup-box a {
+                color: #0095f6;
+                text-decoration: none;
+                font-weight: 600;
+            }
+
+        /* App Store linkləri */
+        .get-app {
+            text-align: center;
+            font-size: 14px;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="login-container">
+        <div class="box">
+            <div class="logo">Instagram</div>
+            <form>
+                <input type="text" placeholder="İstifadəçi adı və ya e-poçt">
+                <input type="password" placeholder="Şifrə">
+                <button type="button" class="login-btn">Giriş et</button>
+            </form>
+
+            <div class="separator">
+                <div class="line"></div>
+                <div class="or-text">VƏ YA</div>
+                <div class="line"></div>
+            </div>
+
+            <a href="#" class="fb-login">Facebook ilə giriş et</a>
+            <a href="#" class="forgot-password">Şifrəni unutmusan?</a>
+        </div>
+
+        <div class="box signup-box">
+            Hesabın yoxdur? <a href="#">Qeydiyyatdan keç</a>
+        </div>
+
+        <div class="get-app">
+            <p>Tətbiqi yüklə.</p>
+            <div style="display: flex; gap: 10px; justify-content: center; margin-top: 10px;">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Download_on_the_App_Store_Badge.svg" width="110" alt="App Store">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" width="110" alt="Play Store">
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

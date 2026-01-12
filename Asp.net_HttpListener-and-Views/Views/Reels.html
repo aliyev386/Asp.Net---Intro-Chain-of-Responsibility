@@ -1,0 +1,177 @@
+﻿<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instagram | Reels</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background-color: #000; /* Reels adətən qara fonda olur */
+            display: flex;
+            justify-content: center;
+            font-family: -apple-system, sans-serif;
+        }
+
+        /* Reels Konteyneri */
+        .reels-wrapper {
+            width: 100%;
+            max-width: 450px; /* Mobil ölçüsü */
+            height: 100vh;
+            overflow-y: scroll;
+            scroll-snap-type: y mandatory; /* Sürüşdürəndə tam dayanma effekti */
+            scrollbar-width: none; /* Firefox üçün scroll gizlətmək */
+        }
+
+            .reels-wrapper::-webkit-scrollbar {
+                display: none; /* Chrome/Safari üçün scroll gizlətmək */
+            }
+
+        /* Hər bir Video Seksiyası */
+        .reel-video {
+            position: relative;
+            width: 100%;
+            height: 100vh;
+            scroll-snap-align: start;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #222;
+            border-bottom: 1px solid #333;
+        }
+
+        /* Video üçün müvəqqəti rəng və ya arxa fon */
+        .video-placeholder {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            background: linear-gradient(180deg, #333, #111);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #555;
+            font-size: 20px;
+        }
+
+        /* Sağ tərəfdəki düymələr (Like, Comment, Share) */
+        .reel-actions {
+            position: absolute;
+            right: 15px;
+            bottom: 100px;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            align-items: center;
+            color: white;
+            z-index: 10;
+        }
+
+        .action-item {
+            text-align: center;
+            cursor: pointer;
+        }
+
+            .action-item span {
+                display: block;
+                font-size: 12px;
+                margin-top: 5px;
+            }
+
+        .icon {
+            font-size: 28px;
+        }
+
+        /* Sol aşağıdakı məlumatlar (Username, Caption) */
+        .reel-info {
+            position: absolute;
+            left: 15px;
+            bottom: 30px;
+            color: white;
+            width: 80%;
+            z-index: 10;
+        }
+
+        .user-row {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 10px;
+        }
+
+            .user-row img {
+                width: 32px;
+                height: 32px;
+                border-radius: 50%;
+                border: 2px solid white;
+            }
+
+        .username {
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        .follow-btn {
+            border: 1px solid white;
+            padding: 2px 10px;
+            border-radius: 5px;
+            font-size: 12px;
+            font-weight: bold;
+        }
+
+        .description {
+            font-size: 14px;
+            margin-top: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="reels-wrapper">
+
+        <section class="reel-video">
+            <div class="video-placeholder">Video 1 (Vertical)</div>
+
+            <div class="reel-actions">
+                <div class="action-item"><div class="icon">❤️</div><span>150k</span></div>
+                <div class="action-item"><div class="icon">💬</div><span>1,200</span></div>
+                <div class="action-item"><div class="icon">🚀</div></div>
+                <div class="action-item"><div class="icon">...</div></div>
+            </div>
+
+            <div class="reel-info">
+                <div class="user-row">
+                    <img src="https://picsum.photos/50/50?random=1" alt="user">
+                    <span class="username">travel_vlogger</span>
+                    <span class="follow-btn">İzlə</span>
+                </div>
+                <div class="description">Bakının gecə mənzərəsi bir başqadır... ✨ #baku #reels</div>
+            </div>
+        </section>
+
+        <section class="reel-video">
+            <div class="video-placeholder">Video 2 (Vertical)</div>
+
+            <div class="reel-actions">
+                <div class="action-item"><div class="icon">❤️</div><span>85k</span></div>
+                <div class="action-item"><div class="icon">💬</div><span>450</span></div>
+                <div class="action-item"><div class="icon">🚀</div></div>
+            </div>
+
+            <div class="reel-info">
+                <div class="user-row">
+                    <img src="https://picsum.photos/50/50?random=2" alt="user">
+                    <span class="username">coding_baku</span>
+                    <span class="follow-btn">İzlə</span>
+                </div>
+                <div class="description">HTML və CSS ilə Reels dizaynı necə yığılır? 💻 #webdev</div>
+            </div>
+        </section>
+
+    </div>
+
+</body>
+</html>
